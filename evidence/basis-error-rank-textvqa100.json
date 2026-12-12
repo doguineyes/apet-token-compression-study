@@ -1,0 +1,20 @@
+{
+  "input": {
+    "rank": 5.0,
+    "percentile": 0.6956521739130435,
+    "relative_error": 6.888119930917944e-09,
+    "max_percentile": 1.565217391304348,
+    "basis_count": 1000,
+    "survived": 0,
+    "questions_with_survivors": 0
+  },
+  "layer16": {
+    "rank": 5.5,
+    "percentile": 4.7368421052631575,
+    "relative_error": 5.196371917657612e-07,
+    "max_percentile": 9.473684210526315,
+    "basis_count": 1000,
+    "survived": 0,
+    "questions_with_survivors": 0
+  }
+}

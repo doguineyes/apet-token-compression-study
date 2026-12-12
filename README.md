@@ -21,6 +21,16 @@ The two methods have the same average visual-token budget across the language mo
 
 Grid64 and QR64 are follow-up comparisons on the same cohorts. The plotted scores and paired FPS64 intervals are available in the [TextVQA summary](evidence/textvqa.json) and [GQA summary](evidence/gqa.json).
 
+## Explore the study
+
+[Read the illustrated method and basis experiment](docs/study.md). To check the main comparison from the two aggregate evidence files, run this command from the repository root with Python 3:
+
+```sh
+python3 scripts/show_results.py
+```
+
+The script uses the Python standard library and runs offline.
+
 ## What I contributed
 
 - Built experiments that vary token selection and merging separately, with checks on retained indices and model replay.

@@ -1,0 +1,27 @@
+{
+  "dataset": "textvqa",
+  "questions": 1000,
+  "images": 1000,
+  "scores_pct": {
+    "Full576": 46.550000000000004,
+    "Random64 (3-seed mean)": 22.956666666666667,
+    "Native ApET": 34.14,
+    "FPS64": 40.440000000000005,
+    "Grid64": 26.689999999999998,
+    "QR64": 41.49
+  },
+  "fps64_minus_native_pp": 6.3,
+  "ci95_pp": [
+    4.09,
+    8.560249999999996
+  ],
+  "bootstrap": "10000 paired image-cluster draws, seed 5901108; random seeds averaged within question. No multiplicity correction; no equivalence declaration.",
+  "secondary_comparisons": [
+    "Grid64",
+    "QR64"
+  ],
+  "source_summaries": [
+    "pruner-confirmation-textvqa-summary.json",
+    "pruner-selectors-textvqa1000-summary-v1.json"
+  ]
+}

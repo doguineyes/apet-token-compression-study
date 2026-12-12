@@ -17,6 +17,10 @@ FPS64 scored higher on TextVQA, where the model had to read the image without OC
 
 The two methods have the same average visual-token budget across the language model. Native ApET starts with 96 tokens and reduces them to 32 midway through the model. FPS64 keeps 64 throughout. This comparison measures answer quality at that budget. Wall-clock speed requires a separate measurement.
 
+![Held-out scores for five compression methods on TextVQA and GQA, with the full model as a reference](figures/heldout-results.png)
+
+Grid64 and QR64 are follow-up comparisons on the same cohorts. The plotted scores and paired FPS64 intervals are available in the [TextVQA summary](evidence/textvqa.json) and [GQA summary](evidence/gqa.json).
+
 ## What I contributed
 
 - Built experiments that vary token selection and merging separately, with checks on retained indices and model replay.

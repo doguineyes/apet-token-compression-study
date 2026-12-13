@@ -56,6 +56,7 @@ python scripts/paired_analysis.py
 
 ## What I contributed
 
+- Packaged the three-method inference comparison for Kaggle and verified it on all 1,000 held-out TextVQA questions. [GPU run record](evidence/textvqa-gpu-verification.json)
 - Built experiments that vary token selection and merging separately, with checks on retained indices and model replay.
 - Tested observations from development data on held-out questions and estimated uncertainty from paired results.
 - Annotated answer regions in TextVQA images to examine which tokens cover the text and how individual answers change after compression.

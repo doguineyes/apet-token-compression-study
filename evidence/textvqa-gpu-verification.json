@@ -1,0 +1,68 @@
+{
+  "dataset": "TextVQA",
+  "platform": "Kaggle",
+  "run_start_utc": "2026-12-13T18:34:40+00:00",
+  "source_jsonl_sha256": "a2b5a367cfaefc18a84eb0ba587661c22ecad26756b2b4166bc86b02d5e615b4",
+  "questions": 1000,
+  "predictions": 3000,
+  "methods": {
+    "full": {
+      "score_pct": 46.55,
+      "exact_answer_matches": 1000,
+      "score_matches": 1000,
+      "token_count_checks_passed": 1000,
+      "changed_answers": []
+    },
+    "apet": {
+      "score_pct": 34.14,
+      "exact_answer_matches": 995,
+      "score_matches": 1000,
+      "token_count_checks_passed": 1000,
+      "changed_answers": [
+        {
+          "question_id": "35502",
+          "archived_answer": "661",
+          "rerun_answer": "61",
+          "archived_score": 0.0,
+          "rerun_score": 0.0
+        },
+        {
+          "question_id": "35810",
+          "archived_answer": "Camera",
+          "rerun_answer": "Train",
+          "archived_score": 0.0,
+          "rerun_score": 0.0
+        },
+        {
+          "question_id": "36163",
+          "archived_answer": "Dialectica: Die Lehre von der Wahrheit und der Macht",
+          "rerun_answer": "Dialectica: Die Lehre von der Wahrheit und der Wahr",
+          "archived_score": 0.0,
+          "rerun_score": 0.0
+        },
+        {
+          "question_id": "36189",
+          "archived_answer": "1-800-987-6543",
+          "rerun_answer": "1-800-555-seasons",
+          "archived_score": 0.0,
+          "rerun_score": 0.0
+        },
+        {
+          "question_id": "36531",
+          "archived_answer": "July 12",
+          "rerun_answer": "July 11",
+          "archived_score": 0.0,
+          "rerun_score": 0.0
+        }
+      ]
+    },
+    "fps64": {
+      "score_pct": 40.44,
+      "exact_answer_matches": 1000,
+      "score_matches": 1000,
+      "token_count_checks_passed": 1000,
+      "changed_answers": [],
+      "position_hash_matches": 1000
+    }
+  }
+}

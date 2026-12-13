@@ -20,7 +20,9 @@ Each run writes a fresh JSONL file with one row per question and method. Inspect
 
 ## Verified full run
 
-On Kaggle, the public runner completed all 1,000 TextVQA questions. All 3,000 per-question scores matched the archived run.
+On Kaggle, the public runner completed all 1,000 TextVQA questions. All 3,000 per-question scores matched the archived run. The [run record](../evidence/textvqa-gpu-verification.json) lists the per-method counts, the five changed answers, and the SHA-256 of the original output.
+
+The public GPU reproduction covers TextVQA. For GQA, the [CPU analysis](../scripts/paired_analysis.py) reproduces the comparison from saved per-question scores.
 
 | Method | TextVQA score | Exact answer matches |
 | --- | ---: | ---: |

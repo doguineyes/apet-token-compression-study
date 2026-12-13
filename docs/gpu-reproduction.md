@@ -16,7 +16,21 @@ The runner observes the input mask and the actual decoder prune calls. FPS64 sel
 
 The reference file contains the 1,000 held-out question IDs, their image hashes, per-case seeds, FPS position hashes, and archived model answers and scores. No images or question text are bundled. The original cohort was selected using metadata before inference, excluding the 100 development and 400 earlier confirmation images. For this public demo, cases are ordered by numeric question ID. The five-question and 200-question options use prefixes of that fixed list.
 
-Each run writes a fresh JSONL file with one row per question and method. Inspect exact answer matches, consensus scores, FPS positions, and observed cuts. An unexpected token count, image hash, or FPS position hash stops the run. The larger runs also check a target of at least 98% exact answer agreement for each method. That target is a validation criterion. Fresh-session agreement and runtime for this public runner still need to be measured.
+Each run writes a fresh JSONL file with one row per question and method. Inspect exact answer matches, consensus scores, FPS positions, and observed cuts. An unexpected token count, image hash, or FPS position hash stops the run. The larger runs also check a target of at least 98% exact answer agreement for each method.
+
+## Verified full run
+
+On Kaggle, the public runner completed all 1,000 TextVQA questions. All 3,000 per-question scores matched the archived run.
+
+| Method | TextVQA score | Exact answer matches |
+| --- | ---: | ---: |
+| Full576 | 46.55 | 1,000 / 1,000 |
+| Native ApET | 34.14 | 995 / 1,000 |
+| FPS64 | 40.44 | 1,000 / 1,000 |
+
+Both versions of each of the five changed ApET answers received zero credit. All observed token counts and all 1,000 FPS64 selections matched. Resampling the paired scores by image gave a gain of 6.30 points for FPS64 over native ApET (95% interval +4.09 to +8.56).
+
+## Choosing a run size
 
 Start with 5 questions. Use 10 to estimate runtime, 200 to compare implementations, or 1,000 to cover the entire TextVQA evaluation cohort. Change the notebook’s LIMIT and rerun only the evaluation cell. Each run creates its own timestamped output. Download the JSONL before ending your session. Only the full cohort corresponds to the published TextVQA averages.
 

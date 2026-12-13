@@ -35,7 +35,7 @@ The script uses the Python standard library and runs offline.
 
 ## Run real model inference
 
-The [Kaggle GPU demo](notebooks/kaggle_gpu_demo.ipynb) generates answers with Full576, native ApET and FPS64 on the same five TextVQA images. It checks token counts and compares each answer with the archived study run. The [GPU guide](docs/gpu-reproduction.md) explains setup and the larger verification runs.
+The [Kaggle GPU demo](notebooks/kaggle_gpu_demo.ipynb) generates answers with Full576, native ApET and FPS64 on the same five TextVQA images. It checks token counts and compares each answer with the archived study run. A [full Kaggle run](docs/gpu-reproduction.md#verified-full-run) reproduced all 3,000 per-question scores on the 1,000-image TextVQA cohort.
 
 ## Run the code
 

@@ -20,6 +20,6 @@ On held-out TextVQA, FPS64 gained 6.30 consensus-score points over native ApET. 
 
 ## How to read the evidence files
 
-The TextVQA and GQA summaries give scores on a 0–100 scale. Their confidence intervals come from 10,000 paired bootstrap draws that resample images. This matters especially on GQA, where 800 questions share 100 images. The results script recalculates each score difference from the two aggregate scores and displays the archived interval. Re-estimating that interval requires the per-image outcomes.
+The TextVQA and GQA summaries give scores on a 0–100 scale. Their confidence intervals come from 10,000 paired bootstrap draws that resample images. This matters especially on GQA, where 800 questions share 100 images. The [paired analysis](../scripts/paired_analysis.py) uses the released question-level scores and anonymous image groups to recalculate both the score differences and the intervals.
 
 Grid64 and QR64 were evaluated later on the same cohorts. Grid64 samples spatially across the content area. QR64 greedily selects the token with the largest residual after reconstruction from the tokens already chosen. Their scores help interpret the comparison, with the reused cohorts limiting claims about a new selector.
